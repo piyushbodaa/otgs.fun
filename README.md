@@ -1,7 +1,7 @@
 # otgs.fun: Oxford The Global School, Nanded
 
 A rebuilt website for Oxford The Global School (CBSE Affiliation No. 1130737), made with [Astro](https://astro.build).
-It is a fast, static site with no server or database, and it can be hosted anywhere (Vercel config included).
+It is a fast, static site with no server or database, and it can be hosted anywhere (Firebase Hosting config included).
 
 **Live:** [otgs.fun](https://otgs.fun) · Official school website: [oxfordtheglobalschool.com](https://oxfordtheglobalschool.com)
 
@@ -54,15 +54,16 @@ nothing is stored by the website.
 
 ## Deploying
 
-The site is hosted on Vercel and connected to this repository: every push to `main` deploys to production at
-[otgs.fun](https://otgs.fun), and pull requests get their own preview URL.
+The site is on Firebase Hosting. Every push to `main` is built, checked and deployed to
+[otgs.fun](https://otgs.fun) by `.github/workflows/deploy.yml`.
 
-`vercel.json` sets clean URLs, caching headers, and 301 redirects from the old WordPress URLs such as
-`/about-otgs/` and `/chairmans-message/`. To deploy manually with the Vercel CLI:
+`firebase.json` sets clean URLs, caching headers, and 301 redirects from the old WordPress URLs such as
+`/about-otgs/` and `/chairmans-message/`. To deploy by hand with the Firebase CLI:
 
 ```bash
-vercel          # preview deployment
-vercel --prod   # production
+npm run build
+firebase hosting:channel:deploy preview --project piyushbodaa-sites-26   # preview, for 7 days
+firebase deploy --only hosting --project piyushbodaa-sites-26            # production
 ```
 
 Any static host (Netlify, Cloudflare Pages, GitHub Pages) also works: upload `dist/` after `npm run build`.
