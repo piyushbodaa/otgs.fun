@@ -1,0 +1,166 @@
+{
+  "hosting": {
+    "site": "piyushbodaa-otgs",
+    "public": "dist",
+    "ignore": [],
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "redirects": [
+      {
+        "source": "/about-otgs",
+        "destination": "/about",
+        "type": 301
+      },
+      {
+        "source": "/vision-mission-values",
+        "destination": "/about#vision",
+        "type": 301
+      },
+      {
+        "source": "/chairmans-message",
+        "destination": "/leadership/chairman",
+        "type": 301
+      },
+      {
+        "source": "/secretary-message",
+        "destination": "/leadership/secretary",
+        "type": 301
+      },
+      {
+        "source": "/managingdirector-message",
+        "destination": "/leadership/managing-director",
+        "type": 301
+      },
+      {
+        "source": "/doo-message",
+        "destination": "/leadership/director-of-operations",
+        "type": 301
+      },
+      {
+        "source": "/school-curriculum",
+        "destination": "/academics",
+        "type": 301
+      },
+      {
+        "source": "/school-tour",
+        "destination": "/contact#enquire",
+        "type": 301
+      },
+      {
+        "source": "/talking-points",
+        "destination": "/academics#approach",
+        "type": 301
+      },
+      {
+        "source": "/admission-process",
+        "destination": "/admissions",
+        "type": 301
+      },
+      {
+        "source": "/overview",
+        "destination": "/academics",
+        "type": 301
+      },
+      {
+        "source": "/pre-primary",
+        "destination": "/academics#pre-primary",
+        "type": 301
+      },
+      {
+        "source": "/primary-program",
+        "destination": "/academics#primary",
+        "type": 301
+      },
+      {
+        "source": "/faculty",
+        "destination": "/academics#faculty",
+        "type": 301
+      },
+      {
+        "source": "/we-love",
+        "destination": "/life#we-love",
+        "type": 301
+      },
+      {
+        "source": "/prep-zone",
+        "destination": "/academics/prep-zone",
+        "type": 301
+      },
+      {
+        "source": "/inclusion-wellbeing",
+        "destination": "/academics#inclusion",
+        "type": 301
+      },
+      {
+        "source": "/activities",
+        "destination": "/life#activities",
+        "type": 301
+      },
+      {
+        "source": "/school-life",
+        "destination": "/life",
+        "type": 301
+      },
+      {
+        "source": "/public-disclosure",
+        "destination": "/mandatory-disclosure",
+        "type": 301
+      },
+      {
+        "source": "/career",
+        "destination": "/careers",
+        "type": 301
+      },
+      {
+        "source": "/contact-us",
+        "destination": "/contact",
+        "type": 301
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=0, s-maxage=3600, must-revalidate"
+          }
+        ]
+      },
+      {
+        "regex": "^/_astro/(.*)$",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+          }
+        ]
+      }
+    ]
+  }
+}
